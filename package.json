@@ -1,0 +1,21 @@
+{
+  "name": "microslop",
+  "version": "1.0.1",
+  "description": "MicroSlop",
+  "license": "ISC",
+  "author": "Adam",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "microslop": "index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AdamEXu/microslop.git"
+  },
+  "homepage": "https://github.com/AdamEXu/microslop",
+  "bugs": "https://github.com/AdamEXu/microslop/issues"
+}
